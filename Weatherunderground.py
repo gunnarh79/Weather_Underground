@@ -14,8 +14,8 @@ UPLOAD_WU = True
 # -----------------------------
 # WEATHER UNDERGROUND SETTINGS
 # -----------------------------
-WU_ID = "IREYKJ15"
-WU_KEY = "5FDMWAoL"
+WU_ID = "ChangeME"
+WU_KEY = "ChangeME"
 WU_URL = "https://weatherstation.wunderground.com/weatherstation/updateweatherstation.php"
 
 # -----------------------------
